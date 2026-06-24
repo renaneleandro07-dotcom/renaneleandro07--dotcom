@@ -1,5 +1,5 @@
 
-# 👋 Olá, eu sou Daniel Steinbruch
+# 👋 Olá, eu sou Renan Souza
 
 ### Transformo conhecimento em soluções.
 
@@ -139,6 +139,4 @@ Sou docente, orientador educacional e analista de sistemas em formação. Minha 
 
 > **"A tecnologia por si só não transforma o mundo. Pessoas que aprendem, inovam e compartilham conhecimento, sim."** 🚀
 
-Dontpad uses cookies and similar technologies to improve your experience and to show you more relevant ads, according to our cookie policy. By clicking 'Accept' you are indicating that you have read and that you accept our Cookie Policy, Privacy Policy and Content Policy.
 
-Accept
